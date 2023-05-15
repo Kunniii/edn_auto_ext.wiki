@@ -1,0 +1,1 @@
+# How to update the extension to latest version
